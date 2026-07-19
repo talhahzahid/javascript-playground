@@ -50,6 +50,9 @@ const greetsUser = (name = 'Ali') => {
 };
 // console.log (greetsUser ('John'));
 
+// 6.Write your own version of map() for arrays.
+
+// 7.Write a function that accepts another function as a callback and applies it to every element of an array.
 const iterate = (arr, cb) => {
   for (let i = 0; i < arr.length; i++) {
     cb (arr[i]);
